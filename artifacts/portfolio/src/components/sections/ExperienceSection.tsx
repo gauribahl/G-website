@@ -5,6 +5,18 @@ import { cn } from "@/lib/utils";
 
 const EXPERIENCES = [
   {
+    title: "Fung Fellow — Health + Innovation",
+    company: "Fung Fellowship · Oncospark",
+    date: "Aug 2025 – Dec 2025",
+    logo: "/fung-fellows-logo.jpeg",
+    logoClass: "object-cover",
+    logoBg: "bg-white",
+    description: [
+      "Engineered a FHIR-compliant REST API pipeline in Python to extract and validate clinical documentation against CMS Medicare coverage rules using LLM-based field mapping.",
+      "Built a React + Firebase dashboard for tracking prior authorization status and audit trails, with LLM-assisted clinical justification validation."
+    ]
+  },
+  {
     title: "Machine Learning Engineer Intern",
     company: "Property Finder",
     date: "May 2025 – Aug 2025",
