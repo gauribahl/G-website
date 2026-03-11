@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { SectionWrapper, SectionHeader } from "@/components/SectionWrapper";
-import { WorldDotMap } from "@/components/WorldDotMap";
+import { MagicCard } from "@/components/ui/magic-card";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -93,25 +93,14 @@ export function ExperienceSection() {
         subtitle="Click any role to see what I worked on."
       />
 
-      <div className="w-full flex flex-col lg:flex-row gap-6">
-        <div className="hidden lg:flex flex-col w-52 flex-shrink-0">
-          <div className="sticky top-24 rounded-2xl border border-border/60 bg-background shadow-sm p-4 overflow-hidden">
-            <p className="text-[10px] font-semibold text-muted-foreground uppercase tracking-widest mb-3 flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-primary inline-block" />
-              Global Footprint
-            </p>
-            <WorldDotMap />
-          </div>
-        </div>
-
-        <div className="flex flex-col md:flex-row gap-3 flex-1">
+      <div className="flex flex-col md:flex-row gap-3 w-full">
         {[EXPERIENCES.filter((_, i) => i % 2 === 0), EXPERIENCES.filter((_, i) => i % 2 !== 0)].map((col, colIdx) => (
           <div key={colIdx} className="flex flex-col gap-3 flex-1">
             {col.map((exp) => {
           const index = EXPERIENCES.indexOf(exp);
           const isOpen = openIndex === index;
           return (
-            <div
+            <MagicCard
               key={index}
               className={cn(
                 "rounded-2xl border transition-all duration-300 bg-background overflow-hidden",
@@ -158,12 +147,11 @@ export function ExperienceSection() {
                   </div>
                 </div>
               </div>
-            </div>
+            </MagicCard>
           );
             })}
           </div>
         ))}
-        </div>
       </div>
     </SectionWrapper>
   );
