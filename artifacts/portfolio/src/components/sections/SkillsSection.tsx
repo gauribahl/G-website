@@ -23,7 +23,7 @@ const SKILL_GROUPS = [
 
 export function SkillsSection() {
   return (
-    <SectionWrapper id="skills">
+    <SectionWrapper id="skills" className="pb-8 md:pb-12">
       <SectionHeader 
         title="Technical Skills" 
         subtitle="Technologies and tools I've worked with across research, internships, and personal projects."

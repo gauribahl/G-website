@@ -4,7 +4,7 @@ import { Github, Linkedin, Mail, Send } from "lucide-react";
 
 export function ContactSection() {
   return (
-    <SectionWrapper id="contact" className="py-24 md:py-40">
+    <SectionWrapper id="contact" className="py-14 md:py-20">
       <div className="max-w-2xl mx-auto text-center bg-muted/40 rounded-3xl p-8 md:p-16 border border-border/50 shadow-sm relative overflow-hidden">
         
         <div className="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-primary/5 rounded-full blur-[60px] pointer-events-none" />
