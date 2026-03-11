@@ -93,7 +93,7 @@ export function ExperienceSection() {
         subtitle="Click any role to see what I worked on."
       />
 
-      <div className="max-w-5xl flex flex-col lg:flex-row gap-6">
+      <div className="w-full flex flex-col lg:flex-row gap-6">
         <div className="hidden lg:flex flex-col w-52 flex-shrink-0">
           <div className="sticky top-24 rounded-2xl border border-border/60 bg-background shadow-sm p-4 overflow-hidden">
             <p className="text-[10px] font-semibold text-muted-foreground uppercase tracking-widest mb-3 flex items-center gap-1.5">

@@ -54,7 +54,7 @@ export function HeroSection() {
           <div className="relative w-56 h-56 md:w-72 md:h-72">
             <div className="absolute inset-0 rounded-full bg-primary/20 blur-2xl scale-110 opacity-50" />
             <img
-              src="/gauri.jpeg"
+              src="/gauri.png"
               alt="Gauri Bahl"
               className="relative w-full h-full rounded-full object-cover object-top border-4 border-background shadow-xl ring-2 ring-primary/20"
             />
