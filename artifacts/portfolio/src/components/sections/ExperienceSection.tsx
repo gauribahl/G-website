@@ -80,7 +80,7 @@ export function ExperienceSection() {
         subtitle="Click any role to see what I worked on."
       />
 
-      <div className="max-w-3xl space-y-3">
+      <div className="max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-3">
         {EXPERIENCES.map((exp, index) => {
           const isOpen = openIndex === index;
           return (
