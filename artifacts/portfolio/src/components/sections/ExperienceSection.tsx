@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { SectionWrapper, SectionHeader } from "@/components/SectionWrapper";
+import { WorldDotMap } from "@/components/WorldDotMap";
 import { ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -92,7 +93,15 @@ export function ExperienceSection() {
         subtitle="Click any role to see what I worked on."
       />
 
-      <div className="max-w-5xl flex flex-col md:flex-row gap-3">
+      <div className="max-w-5xl flex flex-col lg:flex-row gap-6">
+        <div className="hidden lg:flex flex-col w-52 flex-shrink-0">
+          <div className="sticky top-24 rounded-2xl border border-border/60 bg-background shadow-sm p-3 overflow-hidden">
+            <p className="text-[10px] font-semibold text-muted-foreground uppercase tracking-widest mb-2 px-1">Where I've worked</p>
+            <WorldDotMap />
+          </div>
+        </div>
+
+        <div className="flex flex-col md:flex-row gap-3 flex-1">
         {[EXPERIENCES.filter((_, i) => i % 2 === 0), EXPERIENCES.filter((_, i) => i % 2 !== 0)].map((col, colIdx) => (
           <div key={colIdx} className="flex flex-col gap-3 flex-1">
             {col.map((exp) => {
@@ -151,6 +160,7 @@ export function ExperienceSection() {
             })}
           </div>
         ))}
+        </div>
       </div>
     </SectionWrapper>
   );
