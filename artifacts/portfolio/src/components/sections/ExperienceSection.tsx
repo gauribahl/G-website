@@ -80,8 +80,11 @@ export function ExperienceSection() {
         subtitle="Click any role to see what I worked on."
       />
 
-      <div className="max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-3">
-        {EXPERIENCES.map((exp, index) => {
+      <div className="max-w-5xl flex flex-col md:flex-row gap-3">
+        {[EXPERIENCES.filter((_, i) => i % 2 === 0), EXPERIENCES.filter((_, i) => i % 2 !== 0)].map((col, colIdx) => (
+          <div key={colIdx} className="flex flex-col gap-3 flex-1">
+            {col.map((exp) => {
+          const index = EXPERIENCES.indexOf(exp);
           const isOpen = openIndex === index;
           return (
             <div
@@ -136,7 +139,9 @@ export function ExperienceSection() {
               </div>
             </div>
           );
-        })}
+            })}
+          </div>
+        ))}
       </div>
     </SectionWrapper>
   );
