@@ -1,0 +1,9 @@
+packages:
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images: []
+
+notes:
+  - This is a frontend-only portfolio. No backend APIs are expected to be called.
+  - Using standard a tags with hash links for smooth scrolling to sections instead of wouter Links to ensure native browser scroll behavior.
