@@ -120,9 +120,6 @@ export function ExperienceSection() {
                 </div>
 
                 <div className="flex items-center gap-3 flex-shrink-0">
-                  <span className="hidden sm:block text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-                    {exp.date}
-                  </span>
                   <ChevronDown
                     className={cn(
                       "w-5 h-5 text-muted-foreground transition-transform duration-300",
@@ -135,7 +132,7 @@ export function ExperienceSection() {
               <div className={cn("grid transition-all duration-300 ease-in-out", isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]")}>
                 <div className="overflow-hidden">
                   <div className="px-5 md:px-6 pb-5 md:pb-6 pt-1">
-                    <p className="sm:hidden text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">{exp.date}</p>
+                    <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-3">{exp.date}</p>
                     <div className="border-t border-border/40 pt-4">
                       <ul className="space-y-3">
                         {exp.description.map((item, i) => (
