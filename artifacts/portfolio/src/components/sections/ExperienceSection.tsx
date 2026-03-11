@@ -95,8 +95,11 @@ export function ExperienceSection() {
 
       <div className="max-w-5xl flex flex-col lg:flex-row gap-6">
         <div className="hidden lg:flex flex-col w-52 flex-shrink-0">
-          <div className="sticky top-24 rounded-2xl border border-border/60 bg-background shadow-sm p-3 overflow-hidden">
-            <p className="text-[10px] font-semibold text-muted-foreground uppercase tracking-widest mb-2 px-1">Where I've worked</p>
+          <div className="sticky top-24 rounded-2xl border border-border/60 bg-background shadow-sm p-4 overflow-hidden">
+            <p className="text-[10px] font-semibold text-muted-foreground uppercase tracking-widest mb-3 flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-primary inline-block" />
+              Global Footprint
+            </p>
             <WorldDotMap />
           </div>
         </div>

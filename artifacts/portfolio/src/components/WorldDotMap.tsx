@@ -1,60 +1,35 @@
-import { useMemo } from "react";
-import DottedMap from "dotted-map";
+import { MapPin } from "lucide-react";
 
-const PINS = [
-  { lat: 37.87, lng: -122.26, label: "Berkeley, CA" },
-  { lat: 25.2, lng: 55.27, label: "Dubai, UAE" },
-  { lat: 20.59, lng: 78.96, label: "India" },
+const LOCATIONS = [
+  { city: "Berkeley", region: "California, US", flag: "🇺🇸", color: "bg-indigo-500" },
+  { city: "Dubai", region: "UAE", flag: "🇦🇪", color: "bg-amber-500" },
+  { city: "India", region: "South Asia", flag: "🇮🇳", color: "bg-orange-500" },
 ];
 
 export function WorldDotMap() {
-  const svgMap = useMemo(() => {
-    const map = new DottedMap({ height: 60, grid: "diagonal" });
-
-    PINS.forEach(({ lat, lng }) => {
-      map.addPin({
-        lat,
-        lng,
-        svgOptions: { color: "#6366f1", radius: 0.5 },
-      });
-    });
-
-    return map.getSVG({
-      radius: 0.22,
-      color: "#94a3b8",
-      shape: "circle",
-      backgroundColor: "transparent",
-    });
-  }, []);
-
   return (
-    <div className="relative w-full select-none">
-      <img
-        src={`data:image/svg+xml;utf8,${encodeURIComponent(svgMap)}`}
-        alt="World map showing Berkeley, Dubai, and India"
-        className="w-full h-auto opacity-90"
-        draggable={false}
-      />
-      <div className="absolute inset-0 pointer-events-none">
-        {PINS.map(({ lat, lng, label }) => {
-          const x = ((lng + 180) / 360) * 100;
-          const y = ((90 - lat) / 180) * 100;
-          return (
-            <div
-              key={label}
-              className="absolute flex flex-col items-center"
-              style={{ left: `${x}%`, top: `${y}%`, transform: "translate(-50%, -100%)" }}
-            >
-              <div className="relative">
-                <div className="w-2 h-2 rounded-full bg-primary shadow-[0_0_6px_2px] shadow-primary/50" />
-                <div className="absolute inset-0 rounded-full bg-primary/30 animate-ping" />
-              </div>
-              <span className="mt-0.5 text-[9px] font-semibold text-primary/90 bg-background/80 px-1 rounded whitespace-nowrap leading-tight backdrop-blur-sm">
-                {label}
-              </span>
-            </div>
-          );
-        })}
+    <div className="flex flex-col gap-3 w-full">
+      {LOCATIONS.map(({ city, region, flag, color }) => (
+        <div
+          key={city}
+          className="flex items-center gap-3 p-2.5 rounded-xl bg-muted/40 hover:bg-muted/70 transition-colors group"
+        >
+          <div className="relative flex-shrink-0">
+            <div className={`w-2.5 h-2.5 rounded-full ${color}`} />
+            <div className={`absolute inset-0 rounded-full ${color} opacity-40 animate-ping`} />
+          </div>
+          <div className="flex flex-col min-w-0">
+            <span className="text-xs font-semibold text-foreground leading-tight">
+              {flag} {city}
+            </span>
+            <span className="text-[10px] text-muted-foreground leading-tight truncate">{region}</span>
+          </div>
+        </div>
+      ))}
+
+      <div className="mt-1 pt-2.5 border-t border-border/40 flex items-center gap-1.5 text-[10px] text-muted-foreground">
+        <MapPin className="w-3 h-3 flex-shrink-0" />
+        <span>3 locations worldwide</span>
       </div>
     </div>
   );
