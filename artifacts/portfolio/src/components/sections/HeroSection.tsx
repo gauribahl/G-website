@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 
 export function HeroSection() {
   return (
-    <section id="home" className="relative min-h-[90vh] flex flex-col items-center justify-center w-full px-6 pt-24 overflow-hidden">
+    <section id="home" className="relative min-h-[80vh] flex flex-col items-center justify-center w-full px-6 pt-24 overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] -z-10 pointer-events-none" />
       
       <div className="max-w-5xl mx-auto w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12 z-10">
