@@ -1,23 +1,23 @@
 import { SectionWrapper, SectionHeader } from "@/components/SectionWrapper";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Code, Layout, Wrench } from "lucide-react";
+import { Brain, Code, Wrench } from "lucide-react";
 
 const SKILL_GROUPS = [
   {
     title: "Programming Languages",
     icon: <Code className="w-5 h-5" />,
-    skills: ["JavaScript", "TypeScript", "Python", "Java", "C++", "SQL", "HTML/CSS"]
+    skills: ["Python", "Java", "SQL", "JavaScript", "React"]
   },
   {
-    title: "Frameworks & Libraries",
-    icon: <Layout className="w-5 h-5" />,
-    skills: ["React", "Node.js", "Express", "Next.js", "Tailwind CSS", "TensorFlow"]
+    title: "AI / ML & GenAI",
+    icon: <Brain className="w-5 h-5" />,
+    skills: ["PyTorch", "TensorFlow", "Hugging Face Transformers", "LlamaIndex", "LangChain", "Whisper", "Claude API", "OpenAI API", "RAG Pipelines", "LSTM", "Random Forest", "NLP", "Computer Vision", "Few-Shot Prompting"]
   },
   {
-    title: "Tools & Technologies",
+    title: "Tools & Frameworks",
     icon: <Wrench className="w-5 h-5" />,
-    skills: ["Docker", "Git", "PostgreSQL", "MongoDB", "REST APIs", "GraphQL", "AWS", "CI/CD", "Agile/Scrum"]
+    skills: ["AWS (Lambda, Amplify, EC2)", "Docker", "Git", "Linux", "FastAPI", "NumPy", "Pandas", "MongoDB", "MySQL", "SwiftUI"]
   }
 ];
 
@@ -26,7 +26,7 @@ export function SkillsSection() {
     <SectionWrapper id="skills">
       <SectionHeader 
         title="Technical Skills" 
-        subtitle="Technologies and tools I've worked with throughout my academic and professional journey."
+        subtitle="Technologies and tools I've worked with across research, internships, and personal projects."
       />
       
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">

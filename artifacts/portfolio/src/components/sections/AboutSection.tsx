@@ -1,5 +1,5 @@
 import { SectionWrapper, SectionHeader } from "@/components/SectionWrapper";
-import { Code2, GraduationCap, Lightbulb } from "lucide-react";
+import { BookOpen, GraduationCap, Lightbulb } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 export function AboutSection() {
@@ -7,19 +7,19 @@ export function AboutSection() {
     <SectionWrapper id="about" className="bg-muted/30 border-y border-border/50">
       <SectionHeader 
         title="About Me" 
-        subtitle="My journey into software engineering and what drives me to build."
+        subtitle="My journey into AI/ML and what drives me to build."
       />
       
       <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
         <div className="md:col-span-7 space-y-6 text-lg text-muted-foreground leading-relaxed">
           <p>
-            Hello! I'm a passionate software engineer recently graduated from State University with a B.S. in Computer Science. My journey in tech started when I built my first simple website in high school, which sparked a deep curiosity for how digital experiences are created from scratch.
+            I'm a Cognitive Science student at UC Berkeley with a concentration in Machine Learning & AI, expected to graduate in May 2026. My academic path reflects a deep curiosity about how intelligence works — both human and artificial — and how we can build systems that are not just powerful, but genuinely useful.
           </p>
           <p>
-            During my academic career, I focused heavily on full-stack web development, systems architecture, and machine learning. I believe that the best software is not just functionally robust, but also accessible, performant, and delightful to use.
+            I've applied that curiosity in real-world settings, from building production-grade voice intelligence pipelines with LLMs at Property Finder, to designing cloud-native image classification systems for cancer research at Memorial Sloan Kettering. I love working on problems where data, language, and engineering intersect.
           </p>
           <p>
-            When I'm not writing code or debugging complex systems, you can usually find me contributing to open-source projects, reading about new tech trends, or exploring the outdoors. I'm currently looking for a full-time role where I can contribute to meaningful projects and continue growing as an engineer.
+            Outside of work, I'm involved in research through ULAB, exploring machine learning models for behavioral health prediction. I'm currently seeking full-time roles in ML engineering, AI/LLM applications, or software engineering where I can keep pushing the boundaries of what intelligent systems can do.
           </p>
         </div>
         
@@ -27,17 +27,17 @@ export function AboutSection() {
           <InfoCard 
             icon={<GraduationCap className="w-5 h-5 text-primary" />}
             title="Education"
-            description="B.S. Computer Science, State University (Expected May 2025)"
-          />
-          <InfoCard 
-            icon={<Code2 className="w-5 h-5 text-primary" />}
-            title="Focus"
-            description="Full-Stack Web, REST APIs, UI/UX Architecture"
+            description="B.A. Cognitive Science (ML & AI), UC Berkeley · Expected May 2026 · GPA: 3.3"
           />
           <InfoCard 
             icon={<Lightbulb className="w-5 h-5 text-primary" />}
-            title="Interests"
-            description="Open Source, Tech Blogging, AI Integrations"
+            title="Focus Areas"
+            description="LLMs, RAG Pipelines, Computer Vision, NLP, Cloud Infrastructure"
+          />
+          <InfoCard 
+            icon={<BookOpen className="w-5 h-5 text-primary" />}
+            title="Coursework"
+            description="Data Structures, Algorithms, Machine Structures, Computer Security, Discrete Math"
           />
         </div>
       </div>

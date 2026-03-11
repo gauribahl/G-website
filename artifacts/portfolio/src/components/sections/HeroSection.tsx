@@ -4,25 +4,24 @@ import { Button } from "@/components/ui/button";
 export function HeroSection() {
   return (
     <section id="home" className="relative min-h-[90vh] flex flex-col items-center justify-center w-full px-6 pt-24 overflow-hidden">
-      {/* Decorative subtle background element */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] -z-10 pointer-events-none" />
       
       <div className="max-w-4xl mx-auto text-center flex flex-col items-center z-10">
         <div className="mb-6 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-muted border border-border/50 text-sm font-medium text-muted-foreground">
           <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-          Available for new opportunities
+          Open to new opportunities
         </div>
         
         <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight text-foreground mb-6">
-          Hi, I'm <span className="text-primary">Alex Johnson</span>.
+          Hi, I'm <span className="text-primary">Gauri Bahl</span>.
         </h1>
         
         <p className="text-xl md:text-2xl font-medium text-foreground/80 mb-6 max-w-2xl">
-          Computer Science Graduate & Full-Stack Developer
+          Cognitive Science & AI/ML Student at UC Berkeley
         </p>
         
         <p className="text-lg text-muted-foreground mb-10 max-w-2xl leading-relaxed">
-          I build modern, scalable web applications with a focus on clean code and exceptional user experiences. Passionate about solving complex problems through elegant software architecture.
+          I build intelligent systems at the intersection of machine learning and software engineering. Passionate about LLMs, RAG pipelines, and turning complex data into impactful products.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center gap-4 mb-16">
@@ -41,9 +40,9 @@ export function HeroSection() {
         </div>
 
         <div className="flex items-center gap-6">
-          <SocialLink href="https://github.com" icon={<Github className="w-6 h-6" />} label="GitHub" />
-          <SocialLink href="https://linkedin.com" icon={<Linkedin className="w-6 h-6" />} label="LinkedIn" />
-          <SocialLink href="mailto:alex.johnson@email.com" icon={<Mail className="w-6 h-6" />} label="Email" />
+          <SocialLink href="https://github.com/gauribahl" icon={<Github className="w-6 h-6" />} label="GitHub" />
+          <SocialLink href="https://www.linkedin.com/in/gauri-bahl/" icon={<Linkedin className="w-6 h-6" />} label="LinkedIn" />
+          <SocialLink href="mailto:gbahl@berkeley.edu" icon={<Mail className="w-6 h-6" />} label="Email" />
         </div>
       </div>
     </section>

@@ -6,25 +6,25 @@ import { Button } from "@/components/ui/button";
 
 const PROJECTS = [
   {
-    title: "TaskFlow",
-    description: "A comprehensive full-stack task management application designed for productivity. Features include drag-and-drop kanban boards, real-time collaboration, and detailed analytics dashboards.",
-    tags: ["React", "Node.js", "PostgreSQL", "Docker", "Tailwind"],
-    githubUrl: "https://github.com",
-    demoUrl: "https://demo.com",
-  },
-  {
-    title: "ML Weather Predictor",
-    description: "A machine learning pipeline that analyzes historical climate data to predict short-term local weather patterns with high accuracy. Includes a robust REST API for serving predictions.",
-    tags: ["Python", "TensorFlow", "scikit-learn", "Flask", "Pandas"],
-    githubUrl: "https://github.com",
+    title: "Next-Day Smoking Relapse Prediction",
+    description: "Implementing LSTM and Random Forest models on multimodal time-series data (sleep metrics, actigraphy, EMA) to predict next-day smoking relapse vulnerability. Applying LOOCV and SHAP analysis across a 100-participant longitudinal dataset.",
+    tags: ["PyTorch", "Scikit-learn", "Pandas", "LSTM", "SHAP"],
+    githubUrl: "https://github.com/gauribahl",
     demoUrl: null,
   },
   {
-    title: "Portfolio CMS",
-    description: "A headless content management system specifically built for developers to manage their portfolios. Features an intuitive admin panel and blazing fast statically generated frontends.",
-    tags: ["Next.js", "Prisma", "GraphQL", "TypeScript", "Vercel"],
-    githubUrl: "https://github.com",
-    demoUrl: "https://demo.com",
+    title: "AI Powered Workflow Automation",
+    description: "Built a RAG pipeline using LlamaIndex and PyTorch Transformers generating 50K+ searchable embeddings, boosting retrieval accuracy by 40%. Developed an OCR and NLP pipeline to extract and structure text from 10K+ mortgage documents with 35% improved accuracy.",
+    tags: ["LlamaIndex", "PyTorch", "Hugging Face", "Tesseract", "PyMuPDF"],
+    githubUrl: "https://github.com/gauribahl",
+    demoUrl: null,
+  },
+  {
+    title: "Real Estate Price Prediction",
+    description: "Won 'Best Tech' at the 2025 Property Finder Hackathon. Built a state-of-the-art real estate price prediction model using Random Forest and gradient boosting, estimating prices for hundreds of thousands of properties with 5% average error.",
+    tags: ["Python", "Random Forest", "Gradient Boosting", "Scikit-learn", "Pandas"],
+    githubUrl: "https://github.com/gauribahl",
+    demoUrl: null,
   }
 ];
 
@@ -34,10 +34,10 @@ export function ProjectsSection() {
       <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 md:mb-16 gap-4">
         <SectionHeader 
           title="Featured Projects" 
-          subtitle="Some of the notable applications and systems I've built."
+          subtitle="Machine learning and AI systems I've built, researched, and shipped."
         />
         <Button variant="ghost" className="hidden md:flex mb-2 text-primary hover:text-primary/80" asChild>
-          <a href="https://github.com" target="_blank" rel="noreferrer">
+          <a href="https://github.com/gauribahl" target="_blank" rel="noreferrer">
             View all on GitHub <ExternalLink className="ml-2 w-4 h-4" />
           </a>
         </Button>
@@ -51,7 +51,7 @@ export function ProjectsSection() {
       
       <div className="mt-8 flex justify-center md:hidden">
         <Button variant="outline" asChild>
-          <a href="https://github.com" target="_blank" rel="noreferrer">
+          <a href="https://github.com/gauribahl" target="_blank" rel="noreferrer">
             View all on GitHub <Github className="ml-2 w-4 h-4" />
           </a>
         </Button>

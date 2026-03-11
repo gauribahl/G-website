@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import { Menu, X, Github, Linkedin, Mail } from "lucide-react";
 import { useActiveSection } from "@/hooks/use-active-section";
 import { cn } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
 
 const NAV_ITEMS = [
   { label: "Home", id: "home" },
@@ -41,13 +40,12 @@ export function NavBar() {
           href="#home" 
           className="text-xl font-bold tracking-tight text-foreground hover:text-primary transition-colors flex items-center gap-2"
         >
-          <span className="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center text-sm">
-            AJ
+          <span className="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">
+            GB
           </span>
-          Alex.
+          Gauri.
         </a>
 
-        {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           <ul className="flex items-center gap-6">
             {NAV_ITEMS.map((item) => (
@@ -67,18 +65,17 @@ export function NavBar() {
             ))}
           </ul>
           <div className="flex items-center gap-3 pl-6 border-l border-border/50">
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+            <a href="https://github.com/gauribahl" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
               <Github className="w-5 h-5" />
               <span className="sr-only">GitHub</span>
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+            <a href="https://www.linkedin.com/in/gauri-bahl/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
               <Linkedin className="w-5 h-5" />
               <span className="sr-only">LinkedIn</span>
             </a>
           </div>
         </nav>
 
-        {/* Mobile Toggle */}
         <button 
           className="md:hidden text-foreground p-2 -mr-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -87,7 +84,6 @@ export function NavBar() {
         </button>
       </div>
 
-      {/* Mobile Menu */}
       {mobileMenuOpen && (
         <div className="md:hidden absolute top-full left-0 right-0 bg-background border-b border-border shadow-lg py-4 px-6 flex flex-col gap-4 animate-in slide-in-from-top-4 fade-in duration-200">
           <ul className="flex flex-col gap-4">
@@ -109,13 +105,13 @@ export function NavBar() {
             ))}
           </ul>
           <div className="flex items-center gap-4 pt-4 border-t border-border/50">
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
+            <a href="https://github.com/gauribahl" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
               <Github className="w-5 h-5" />
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
+            <a href="https://www.linkedin.com/in/gauri-bahl/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
               <Linkedin className="w-5 h-5" />
             </a>
-            <a href="mailto:alex.johnson@email.com" className="text-muted-foreground hover:text-foreground">
+            <a href="mailto:gbahl@berkeley.edu" className="text-muted-foreground hover:text-foreground">
               <Mail className="w-5 h-5" />
             </a>
           </div>
