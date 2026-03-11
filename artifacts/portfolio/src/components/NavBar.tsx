@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Github, Linkedin, Mail } from "lucide-react";
+import { Menu, X, Github, Linkedin, Sun, Moon } from "lucide-react";
 import { useActiveSection } from "@/hooks/use-active-section";
+import { useTheme } from "@/hooks/use-theme";
 import { cn } from "@/lib/utils";
 
 const NAV_ITEMS = [
@@ -15,13 +16,11 @@ const NAV_ITEMS = [
 export function NavBar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  
   const activeSection = useActiveSection(NAV_ITEMS.map(i => i.id));
+  const { theme, toggleTheme } = useTheme();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
+    const handleScroll = () => setIsScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -46,6 +45,7 @@ export function NavBar() {
           Gauri.
         </a>
 
+        {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           <ul className="flex items-center gap-6">
             {NAV_ITEMS.map((item) => (
@@ -54,9 +54,7 @@ export function NavBar() {
                   href={`#${item.id}`}
                   className={cn(
                     "text-sm font-medium transition-colors hover:text-primary",
-                    activeSection === item.id 
-                      ? "text-primary" 
-                      : "text-muted-foreground"
+                    activeSection === item.id ? "text-primary" : "text-muted-foreground"
                   )}
                 >
                   {item.label}
@@ -73,17 +71,35 @@ export function NavBar() {
               <Linkedin className="w-5 h-5" />
               <span className="sr-only">LinkedIn</span>
             </a>
+            <button
+              onClick={toggleTheme}
+              className="p-1.5 rounded-md text-muted-foreground hover:text-foreground hover:bg-muted/60 transition-colors"
+              aria-label="Toggle theme"
+            >
+              {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
           </div>
         </nav>
 
-        <button 
-          className="md:hidden text-foreground p-2 -mr-2"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-        </button>
+        {/* Mobile: theme toggle + hamburger */}
+        <div className="md:hidden flex items-center gap-2">
+          <button
+            onClick={toggleTheme}
+            className="p-2 rounded-md text-muted-foreground hover:text-foreground hover:bg-muted/60 transition-colors"
+            aria-label="Toggle theme"
+          >
+            {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+          </button>
+          <button 
+            className="text-foreground p-2 -mr-2"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
+        </div>
       </div>
 
+      {/* Mobile Menu */}
       {mobileMenuOpen && (
         <div className="md:hidden absolute top-full left-0 right-0 bg-background border-b border-border shadow-lg py-4 px-6 flex flex-col gap-4 animate-in slide-in-from-top-4 fade-in duration-200">
           <ul className="flex flex-col gap-4">
@@ -94,9 +110,7 @@ export function NavBar() {
                   onClick={closeMobileMenu}
                   className={cn(
                     "block text-base font-medium py-2 transition-colors",
-                    activeSection === item.id 
-                      ? "text-primary" 
-                      : "text-muted-foreground"
+                    activeSection === item.id ? "text-primary" : "text-muted-foreground"
                   )}
                 >
                   {item.label}
@@ -110,9 +124,6 @@ export function NavBar() {
             </a>
             <a href="https://www.linkedin.com/in/gauri-bahl/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-foreground">
               <Linkedin className="w-5 h-5" />
-            </a>
-            <a href="mailto:gbahl@berkeley.edu" className="text-muted-foreground hover:text-foreground">
-              <Mail className="w-5 h-5" />
             </a>
           </div>
         </div>
