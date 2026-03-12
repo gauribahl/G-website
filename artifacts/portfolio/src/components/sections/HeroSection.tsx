@@ -19,7 +19,7 @@ export function HeroSection() {
           </p>
           
           <p className="text-base md:text-lg text-muted-foreground mb-10 max-w-xl leading-relaxed">
-            Cognitive Science meets GenAI engineering.
+            Cognitive Science meets GenAI engineering. Passionate about LLMs, RAG pipelines, and turning complex data into impactful projects.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 mb-10">
