@@ -19,7 +19,7 @@ export function HeroSection() {
           </p>
           
           <p className="text-base md:text-lg text-muted-foreground mb-10 max-w-xl leading-relaxed">
-            I build intelligent systems at the intersection of machine learning and software engineering. Passionate about LLMs, RAG pipelines, and turning complex data into impactful products.
+            Cognitive Science meets GenAI engineering.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 mb-10">

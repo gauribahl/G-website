@@ -3,13 +3,11 @@ import { BookOpen, Lightbulb } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { MagicCard } from "@/components/ui/magic-card";
 
-const COURSEWORK = [
-  "Structure and Interpretation of Computer Programs",
-  "Data Structures and Algorithms",
-  "Discrete Mathematics",
-  "Machine Structures",
-  "Efficient Algorithms and Intractable Problems",
-  "Computer Security",
+const EXPLORING = [
+  "Agentic workflows (n8n, LangChain)",
+  "Diffusion models",
+  "LLM evaluation & red-teaming",
+  "Multimodal systems",
 ];
 
 export function AboutSection() {
@@ -34,20 +32,6 @@ export function AboutSection() {
         </div>
         
         <div className="md:col-span-5 space-y-4">
-          <MagicCard className="rounded-xl border border-border/60 shadow-sm bg-background/50 backdrop-blur-sm hover:shadow-md transition-shadow">
-            <Card className="border-0 shadow-none bg-transparent">
-              <CardContent className="p-5 flex items-start gap-4">
-                <div className="p-1.5 rounded-lg bg-background border border-border/40 mt-0.5 flex-shrink-0">
-                  <img src="/berkeley-logo.png" alt="UC Berkeley" className="w-8 h-8 object-contain" />
-                </div>
-                <div>
-                  <h4 className="font-semibold text-foreground">Education</h4>
-                  <p className="text-sm text-muted-foreground mt-1">B.A. Cognitive Science (AI & ML), UC Berkeley · Expected May 2026</p>
-                </div>
-              </CardContent>
-            </Card>
-          </MagicCard>
-
           <InfoCard 
             icon={<Lightbulb className="w-5 h-5 text-primary" />}
             title="Focus Areas"
@@ -61,12 +45,12 @@ export function AboutSection() {
                   <BookOpen className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-foreground mb-2">Relevant Coursework</h4>
+                  <h4 className="font-semibold text-foreground mb-2">Currently Exploring</h4>
                   <ul className="space-y-1">
-                    {COURSEWORK.map((course) => (
-                      <li key={course} className="text-xs text-muted-foreground flex items-start gap-1.5">
+                    {EXPLORING.map((item) => (
+                      <li key={item} className="text-xs text-muted-foreground flex items-start gap-1.5">
                         <span className="text-primary/50 mt-0.5">▸</span>
-                        {course}
+                        {item}
                       </li>
                     ))}
                   </ul>

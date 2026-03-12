@@ -1,6 +1,6 @@
 import { SectionWrapper } from "@/components/SectionWrapper";
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail, Send } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 export function ContactSection() {
   return (
@@ -11,16 +11,8 @@ export function ContactSection() {
         <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-primary/5 rounded-full blur-[60px] pointer-events-none" />
 
         <div className="relative z-10">
-          <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary/10 text-primary mb-6">
-            <Send className="w-8 h-8 ml-1" />
-          </div>
-          
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-foreground mb-6">
-            Let's work together
-          </h2>
-          
-          <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-            I'm actively looking for new opportunities in ML engineering, AI/LLM applications, and software engineering. Whether you have a role, a project, or just want to connect, I'd love to hear from you.
+          <p className="text-2xl md:text-3xl font-semibold text-foreground mb-10 leading-relaxed">
+            Let's talk: roles, ideas, or anything in between!
           </p>
           
           <Button size="lg" className="rounded-full px-8 text-base h-14 font-semibold shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all hover:-translate-y-0.5 w-full sm:w-auto" asChild>
