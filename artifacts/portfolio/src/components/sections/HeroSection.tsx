@@ -10,11 +10,6 @@ export function HeroSection() {
         
         {/* Text content */}
         <div className="flex flex-col items-center md:items-start text-center md:text-left flex-1">
-          <div className="mb-6 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-muted border border-border/50 text-sm font-medium text-muted-foreground">
-            <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-            Open to new opportunities
-          </div>
-          
           <h1 className="text-5xl md:text-6xl font-extrabold tracking-tight text-foreground mb-4">
             Hi, I'm <span className="text-primary">Gauri Bahl</span>.
           </h1>

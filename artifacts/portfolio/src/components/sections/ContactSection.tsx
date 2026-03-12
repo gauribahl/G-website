@@ -20,7 +20,7 @@ export function ContactSection() {
           </h2>
           
           <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-            I'm actively looking for new opportunities in ML engineering, AI/LLM applications, and software engineering. Whether you have a role, a project, or just want to connect — I'd love to hear from you.
+            I'm actively looking for new opportunities in ML engineering, AI/LLM applications, and software engineering. Whether you have a role, a project, or just want to connect, I'd love to hear from you.
           </p>
           
           <Button size="lg" className="rounded-full px-8 text-base h-14 font-semibold shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all hover:-translate-y-0.5 w-full sm:w-auto" asChild>

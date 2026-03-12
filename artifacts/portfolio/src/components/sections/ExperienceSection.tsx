@@ -39,7 +39,7 @@ const EXPERIENCES = [
     logoClass: "object-cover",
     logoBg: "bg-white",
     description: [
-      "Led a 10+ member committee through a GenAI and deep learning curriculum covering transformer-based LLMs, PyTorch, TensorFlow, and model interpretability — guiding hands-on projects from concept to implementation.",
+      "Led a 10+ member committee through a GenAI and deep learning curriculum covering transformer-based LLMs, PyTorch, TensorFlow, and model interpretability, guiding hands-on projects from concept to implementation.",
       "Mentored 2 real-world projects to completion (medical image segmentation, fake news detection), supporting end-to-end deep learning workflows and achieving 80%+ model accuracy."
     ]
   },
@@ -68,7 +68,7 @@ const EXPERIENCES = [
     ]
   },
   {
-    title: "Fung Fellow — Health + Innovation",
+    title: "Fung Fellow: Health + Innovation",
     company: "Fung Fellowship · Oncospark",
     date: "Aug 2025 – Dec 2025",
     logo: "/fung-fellows-logo.jpeg",

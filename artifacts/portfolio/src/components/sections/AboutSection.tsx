@@ -23,13 +23,13 @@ export function AboutSection() {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
         <div className="md:col-span-7 space-y-6 text-lg text-muted-foreground leading-relaxed">
           <p>
-            I'm a Cognitive Science student at UC Berkeley with a concentration in Machine Learning & AI, expected to graduate in May 2026. My academic path reflects a deep curiosity about how intelligence works — both human and artificial — and how we can build systems that are not just powerful, but genuinely useful.
+            I'm a Cognitive Science (ML & AI) student at UC Berkeley, graduating May 2026. I love working on problems where data, language, and engineering intersect and keen to explore how foundation models reason, generalize, sometimes spectacularly failing as well.
           </p>
           <p>
-            I've applied that curiosity in real-world settings, from building production-grade voice intelligence pipelines with LLMs at Property Finder, to designing cloud-native image classification systems for cancer research at Memorial Sloan Kettering. I love working on problems where data, language, and engineering intersect.
+            I've built production agentic voice pipelines at Property Finder and cloud-native cancer detection systems at Memorial Sloan Kettering. I have experience building RAG pipelines, LLM evals, and agentic workflows. Currently, I'm involved in ML research in behavioral health through ULAB @ Berkeley.
           </p>
           <p>
-            Outside of work, I'm involved in research through ULAB, exploring machine learning models for behavioral health prediction. I'm currently seeking full-time roles in ML engineering, AI/LLM applications, or software engineering where I can keep pushing the boundaries of what intelligent systems can do.
+            I care about the gap between what AI claims to do and what it actually does. That's what keeps me building.
           </p>
         </div>
         
